@@ -2,6 +2,8 @@
 
 一个可直接打开的单文件 3D 粒子圣诞树。深蓝夜空、薰衣草紫与雾霾蓝的树体、蓝紫色极光、飘雪、手写圣诞祝福，支持拖动旋转和缩放。
 
+**在线预览**：https://vexelraven.github.io/particle-christmas-tree/
+
 ![preview](preview.png)
 
 ## 效果
